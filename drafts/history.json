@@ -1,5 +1,4 @@
 [
-  "Reconciling Discrepancies and Ensuring Consistency Between Periodic EDI 846 Inventory Updates and Real-Time API-Driven WMS/OMS Feeds",
   "Architecting for End-to-End Observability in High-Volume Hybrid Logistics Integration (API & EDI)",
   "Architecting for Dynamic Order Splitting and Financial Reconciliation Driven by WMS-Initiated Partial Shipments via EDI 945/940 in Hybrid Architectures",
   "Synchronizing Real-time WMS Execution Updates (API) with Definitive EDI 945 Confirmations for OMS/ERP Consistency",
@@ -13,5 +12,6 @@
   "Architecting Multi-Tenant Logistics Integration Platforms: Balancing Partner Isolation, Data Sovereignty, and Cost-Efficiency in Hybrid Environments",
   "Architecting for Schema Evolution and API Versioning Across Diverse WMS/OMS/ERP Ecosystems in Hybrid Integration",
   "API Gateway Management & Advanced Traffic Shaping for High-Volume B2B Logistics Integrations",
-  "Handling Out-of-Sequence EDI 850/860 Purchase Orders and Cancellations in High-Velocity Fulfillment"
+  "Handling Out-of-Sequence EDI 850/860 Purchase Orders and Cancellations in High-Velocity Fulfillment",
+  "Handling Out-of-Memory (OOM) Exceptions and Payload Parsing Deadlocks in Enterprise Service Bus (ESB) Routing of Massive EDI 850/846 Batches"
 ]
