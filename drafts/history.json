@@ -1,5 +1,4 @@
 [
-  "Synchronizing Real-time WMS Execution Updates (API) with Definitive EDI 945 Confirmations for OMS/ERP Consistency",
   "Architecting for Comprehensive Performance and Resiliency Testing in High-Volume Hybrid Logistics Integration",
   "Architecting for End-to-End Data Security, Encryption, and Auditability in High-Volume Hybrid Logistics Integrations (API & EDI)",
   "Architecting Dynamic Rule-Based Data Transformation Engines for Multi-Partner Hybrid Logistics Integrations",
@@ -13,5 +12,6 @@
   "Handling Out-of-Sequence EDI 850/860 Purchase Orders and Cancellations in High-Velocity Fulfillment",
   "Handling Out-of-Memory (OOM) Exceptions and Payload Parsing Deadlocks in Enterprise Service Bus (ESB) Routing of Massive EDI 850/846 Batches",
   "Handling Concurrent Inventory Allocation Failures and Race Conditions in Multi-Channel ERP/WMS Integrations",
-  "Handling NetSuite **Governance Limits** and Concurrency Bottlenecks During High-Volume WMS Inventory Adjustments"
+  "Handling NetSuite **Governance Limits** and Concurrency Bottlenecks During High-Volume WMS Inventory Adjustments",
+  "Handling **Deadlocks and Serialization Failures** in High-Volume ERP-WMS Cross-System Transactions"
 ]
