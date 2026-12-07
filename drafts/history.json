@@ -1,5 +1,4 @@
 [
-  "Architecting for Comprehensive Performance and Resiliency Testing in High-Volume Hybrid Logistics Integration",
   "Architecting for End-to-End Data Security, Encryption, and Auditability in High-Volume Hybrid Logistics Integrations (API & EDI)",
   "Architecting Dynamic Rule-Based Data Transformation Engines for Multi-Partner Hybrid Logistics Integrations",
   "Architecting for Dynamic Order Routing & Fulfillment Prioritization Across Heterogeneous WMS/3PL Networks",
@@ -13,5 +12,6 @@
   "Handling Out-of-Memory (OOM) Exceptions and Payload Parsing Deadlocks in Enterprise Service Bus (ESB) Routing of Massive EDI 850/846 Batches",
   "Handling Concurrent Inventory Allocation Failures and Race Conditions in Multi-Channel ERP/WMS Integrations",
   "Handling NetSuite **Governance Limits** and Concurrency Bottlenecks During High-Volume WMS Inventory Adjustments",
-  "Handling **Deadlocks and Serialization Failures** in High-Volume ERP-WMS Cross-System Transactions"
+  "Handling **Deadlocks and Serialization Failures** in High-Volume ERP-WMS Cross-System Transactions",
+  "Handling Cross-Currency Financial Ledger Inconsistencies During Global 3PL Settlement and Multi-ERP Reconciliation"
 ]
