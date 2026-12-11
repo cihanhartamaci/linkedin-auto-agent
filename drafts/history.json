@@ -1,5 +1,4 @@
 [
-  "Architecting for Dynamic Order Routing & Fulfillment Prioritization Across Heterogeneous WMS/3PL Networks",
   "Architecting Master Data Synchronization and Governance across Heterogeneous ERP, OMS, and WMS Systems",
   "Event-Driven Architecture (EDA) for Real-time State Propagation across Hybrid API/EDI Logistics Ecosystems",
   "Architecting for Distributed Transactional Consistency in Real-time Inventory Reservation & Allocation Across Multi-Channel Fulfillment Systems",
@@ -13,5 +12,6 @@
   "Handling **Deadlocks and Serialization Failures** in High-Volume ERP-WMS Cross-System Transactions",
   "Handling Cross-Currency Financial Ledger Inconsistencies During Global 3PL Settlement and Multi-ERP Reconciliation",
   "Handling **Asynchronous State Reconciliation** and **Split-Brain Scenarios** in Multi-Region WMS-ERP Deployments",
-  "Handling Batch-to-Stream Convergences in Middleware for High-Frequency 940/945 EDI-to-API Transformations"
+  "Handling Batch-to-Stream Convergences in Middleware for High-Frequency 940/945 EDI-to-API Transformations",
+  "Handling **Asynchronous Sequence Anomalies** in EDI 940/945 Outbound WMS Despatch Advices via Hybrid Integration Middleware"
 ]
