@@ -1,5 +1,4 @@
 [
-  "Event-Driven Architecture (EDA) for Real-time State Propagation across Hybrid API/EDI Logistics Ecosystems",
   "Architecting for Distributed Transactional Consistency in Real-time Inventory Reservation & Allocation Across Multi-Channel Fulfillment Systems",
   "Architecting Multi-Tenant Logistics Integration Platforms: Balancing Partner Isolation, Data Sovereignty, and Cost-Efficiency in Hybrid Environments",
   "Architecting for Schema Evolution and API Versioning Across Diverse WMS/OMS/ERP Ecosystems in Hybrid Integration",
@@ -13,5 +12,6 @@
   "Handling **Asynchronous State Reconciliation** and **Split-Brain Scenarios** in Multi-Region WMS-ERP Deployments",
   "Handling Batch-to-Stream Convergences in Middleware for High-Frequency 940/945 EDI-to-API Transformations",
   "Handling **Asynchronous Sequence Anomalies** in EDI 940/945 Outbound WMS Despatch Advices via Hybrid Integration Middleware",
-  "Handling **ERP-side Database Lock Contention** Caused by High-Frequency WMS License Plate Number (LPN) Ingestion"
+  "Handling **ERP-side Database Lock Contention** Caused by High-Frequency WMS License Plate Number (LPN) Ingestion",
+  "Handling **Asynchronous Rate-Limiting and Backpressure Propagation** in Hybrid SAP-to-WMS EDI/API Ingestion Pipelines"
 ]
