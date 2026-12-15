@@ -1,5 +1,4 @@
 [
-  "Architecting Multi-Tenant Logistics Integration Platforms: Balancing Partner Isolation, Data Sovereignty, and Cost-Efficiency in Hybrid Environments",
   "Architecting for Schema Evolution and API Versioning Across Diverse WMS/OMS/ERP Ecosystems in Hybrid Integration",
   "API Gateway Management & Advanced Traffic Shaping for High-Volume B2B Logistics Integrations",
   "Handling Out-of-Sequence EDI 850/860 Purchase Orders and Cancellations in High-Velocity Fulfillment",
@@ -13,5 +12,6 @@
   "Handling **Asynchronous Sequence Anomalies** in EDI 940/945 Outbound WMS Despatch Advices via Hybrid Integration Middleware",
   "Handling **ERP-side Database Lock Contention** Caused by High-Frequency WMS License Plate Number (LPN) Ingestion",
   "Handling **Asynchronous Rate-Limiting and Backpressure Propagation** in Hybrid SAP-to-WMS EDI/API Ingestion Pipelines",
-  "Handling **Cross-System Referential Integrity Violations** During Mass Item Master and SKU Matrix Synchronization Across Heterogeneous ERP and WMS Platforms"
+  "Handling **Cross-System Referential Integrity Violations** During Mass Item Master and SKU Matrix Synchronization Across Heterogeneous ERP and WMS Platforms",
+  "Handling Cross-Border Customs Compliance and Deferred Duty Settlements in Automated ERP-WMS Export Fulfillment Workflows"
 ]
