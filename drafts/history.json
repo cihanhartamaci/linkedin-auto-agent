@@ -1,5 +1,4 @@
 [
-  "Architecting for Schema Evolution and API Versioning Across Diverse WMS/OMS/ERP Ecosystems in Hybrid Integration",
   "API Gateway Management & Advanced Traffic Shaping for High-Volume B2B Logistics Integrations",
   "Handling Out-of-Sequence EDI 850/860 Purchase Orders and Cancellations in High-Velocity Fulfillment",
   "Handling Out-of-Memory (OOM) Exceptions and Payload Parsing Deadlocks in Enterprise Service Bus (ESB) Routing of Massive EDI 850/846 Batches",
@@ -13,5 +12,6 @@
   "Handling **ERP-side Database Lock Contention** Caused by High-Frequency WMS License Plate Number (LPN) Ingestion",
   "Handling **Asynchronous Rate-Limiting and Backpressure Propagation** in Hybrid SAP-to-WMS EDI/API Ingestion Pipelines",
   "Handling **Cross-System Referential Integrity Violations** During Mass Item Master and SKU Matrix Synchronization Across Heterogeneous ERP and WMS Platforms",
-  "Handling Cross-Border Customs Compliance and Deferred Duty Settlements in Automated ERP-WMS Export Fulfillment Workflows"
+  "Handling Cross-Border Customs Compliance and Deferred Duty Settlements in Automated ERP-WMS Export Fulfillment Workflows",
+  "Handling Distributed **Saga Pattern Compensations** and Cascading Rollbacks in Cross-System Return Merchandise Authorizations (RMA) Across NetSuite OMS and Tier-1 WMS"
 ]
