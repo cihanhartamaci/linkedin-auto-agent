@@ -1,5 +1,4 @@
 [
-  "Handling Out-of-Memory (OOM) Exceptions and Payload Parsing Deadlocks in Enterprise Service Bus (ESB) Routing of Massive EDI 850/846 Batches",
   "Handling Concurrent Inventory Allocation Failures and Race Conditions in Multi-Channel ERP/WMS Integrations",
   "Handling NetSuite **Governance Limits** and Concurrency Bottlenecks During High-Volume WMS Inventory Adjustments",
   "Handling **Deadlocks and Serialization Failures** in High-Volume ERP-WMS Cross-System Transactions",
@@ -13,5 +12,6 @@
   "Handling Cross-Border Customs Compliance and Deferred Duty Settlements in Automated ERP-WMS Export Fulfillment Workflows",
   "Handling Distributed **Saga Pattern Compensations** and Cascading Rollbacks in Cross-System Return Merchandise Authorizations (RMA) Across NetSuite OMS and Tier-1 WMS",
   "Handling **Asynchronous Circuit Breaking and Cascading Timeout Failures** in Real-Time Enterprise Service Bus (ESB) Routing Between NetSuite and Tier-1 WMS Platforms",
-  "Handling **Asynchronous Token Bucket Exhaustion and Distributed Rate-Limiting Collisions** in High-Frequency NetSuite RESTlet Integration Layers"
+  "Handling **Asynchronous Token Bucket Exhaustion and Distributed Rate-Limiting Collisions** in High-Frequency NetSuite RESTlet Integration Layers",
+  "Handling Distributed Partition Rebalancing and Offset Lag Spikes During High-Throughput Kafka-Based WMS Event Streaming"
 ]
