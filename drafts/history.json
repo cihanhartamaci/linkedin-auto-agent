@@ -1,5 +1,4 @@
 [
-  "Handling Concurrent Inventory Allocation Failures and Race Conditions in Multi-Channel ERP/WMS Integrations",
   "Handling NetSuite **Governance Limits** and Concurrency Bottlenecks During High-Volume WMS Inventory Adjustments",
   "Handling **Deadlocks and Serialization Failures** in High-Volume ERP-WMS Cross-System Transactions",
   "Handling Cross-Currency Financial Ledger Inconsistencies During Global 3PL Settlement and Multi-ERP Reconciliation",
@@ -13,5 +12,6 @@
   "Handling Distributed **Saga Pattern Compensations** and Cascading Rollbacks in Cross-System Return Merchandise Authorizations (RMA) Across NetSuite OMS and Tier-1 WMS",
   "Handling **Asynchronous Circuit Breaking and Cascading Timeout Failures** in Real-Time Enterprise Service Bus (ESB) Routing Between NetSuite and Tier-1 WMS Platforms",
   "Handling **Asynchronous Token Bucket Exhaustion and Distributed Rate-Limiting Collisions** in High-Frequency NetSuite RESTlet Integration Layers",
-  "Handling Distributed Partition Rebalancing and Offset Lag Spikes During High-Throughput Kafka-Based WMS Event Streaming"
+  "Handling Distributed Partition Rebalancing and Offset Lag Spikes During High-Throughput Kafka-Based WMS Event Streaming",
+  "Handling **Idempotency Key Collisions** and TTL Expiration Discrepancies in High-Throughput Webhook-Driven WMS-to-OMS Fulfillment Pipelines"
 ]
