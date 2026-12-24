@@ -1,5 +1,4 @@
 [
-  "Handling **Deadlocks and Serialization Failures** in High-Volume ERP-WMS Cross-System Transactions",
   "Handling Cross-Currency Financial Ledger Inconsistencies During Global 3PL Settlement and Multi-ERP Reconciliation",
   "Handling **Asynchronous State Reconciliation** and **Split-Brain Scenarios** in Multi-Region WMS-ERP Deployments",
   "Handling Batch-to-Stream Convergences in Middleware for High-Frequency 940/945 EDI-to-API Transformations",
@@ -13,5 +12,6 @@
   "Handling **Asynchronous Token Bucket Exhaustion and Distributed Rate-Limiting Collisions** in High-Frequency NetSuite RESTlet Integration Layers",
   "Handling Distributed Partition Rebalancing and Offset Lag Spikes During High-Throughput Kafka-Based WMS Event Streaming",
   "Handling **Idempotency Key Collisions** and TTL Expiration Discrepancies in High-Throughput Webhook-Driven WMS-to-OMS Fulfillment Pipelines",
-  "Handling **Asynchronous Schema Evolution and Backward Compatibility** in Multi-Tenant EDI 850/846/940/945 Translation Pipelines"
+  "Handling **Asynchronous Schema Evolution and Backward Compatibility** in Multi-Tenant EDI 850/846/940/945 Translation Pipelines",
+  "Handling **Cross-System Stock Ledger Discrepancies** Caused by Asynchronous Lot and Serial Number Allocation Failures Between Tier-1 WMS and SAP EWM"
 ]
