@@ -1,5 +1,4 @@
 [
-  "Handling **ERP-side Database Lock Contention** Caused by High-Frequency WMS License Plate Number (LPN) Ingestion",
   "Handling **Asynchronous Rate-Limiting and Backpressure Propagation** in Hybrid SAP-to-WMS EDI/API Ingestion Pipelines",
   "Handling **Cross-System Referential Integrity Violations** During Mass Item Master and SKU Matrix Synchronization Across Heterogeneous ERP and WMS Platforms",
   "Handling Cross-Border Customs Compliance and Deferred Duty Settlements in Automated ERP-WMS Export Fulfillment Workflows",
@@ -13,5 +12,6 @@
   "Handling **Asynchronous Deadlock Resolution and Lock Escalation** During Concurrent WMS Pick-Confirmation and ERP Invoicing Transactions",
   "Handling **Asynchronous Garbage Collection and Memory Leak Remediation** in High-Throughput Node.js Middleware Processing Real-Time EDI/API Logistics Streams",
   "Handling **Asynchronous Garbage Collection Pause Propagation and V8 Heap Fragmentation** in High-Throughput Node.js Middleware Processing Real-Time EDI/API Logistics Streams",
-  "Handling **Asynchronous Garbage Collection Pause Propagation and V8 Heap Fragmentation** in High-Throughput Node.js Middleware Processing Real-Time EDI/API Logistics Streams"
+  "Handling **Asynchronous Garbage Collection Pause Propagation and V8 Heap Fragmentation** in High-Throughput Node.js Middleware Processing Real-Time EDI/API Logistics Streams",
+  "Handling **Asynchronous Circuit Breaking and Distributed Timeout Cascades** in Multi-Tiered SAP and WMS Inventory Allocation Pipelines"
 ]
