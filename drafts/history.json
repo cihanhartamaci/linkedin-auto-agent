@@ -1,5 +1,4 @@
 [
-  "Handling **Cross-System Referential Integrity Violations** During Mass Item Master and SKU Matrix Synchronization Across Heterogeneous ERP and WMS Platforms",
   "Handling Cross-Border Customs Compliance and Deferred Duty Settlements in Automated ERP-WMS Export Fulfillment Workflows",
   "Handling Distributed **Saga Pattern Compensations** and Cascading Rollbacks in Cross-System Return Merchandise Authorizations (RMA) Across NetSuite OMS and Tier-1 WMS",
   "Handling **Asynchronous Circuit Breaking and Cascading Timeout Failures** in Real-Time Enterprise Service Bus (ESB) Routing Between NetSuite and Tier-1 WMS Platforms",
@@ -13,5 +12,6 @@
   "Handling **Asynchronous Garbage Collection Pause Propagation and V8 Heap Fragmentation** in High-Throughput Node.js Middleware Processing Real-Time EDI/API Logistics Streams",
   "Handling **Asynchronous Garbage Collection Pause Propagation and V8 Heap Fragmentation** in High-Throughput Node.js Middleware Processing Real-Time EDI/API Logistics Streams",
   "Handling **Asynchronous Circuit Breaking and Distributed Timeout Cascades** in Multi-Tiered SAP and WMS Inventory Allocation Pipelines",
-  "Handling **Cross-System Pagination Drift and Cursor Invalidation** During High-Volume Inventory Delta Syncs Between SAP S/4HANA and Tier-1 WMS Platforms"
+  "Handling **Cross-System Pagination Drift and Cursor Invalidation** During High-Volume Inventory Delta Syncs Between SAP S/4HANA and Tier-1 WMS Platforms",
+  "Handling **Asynchronous Thread Pool Starvation and Connection Leakage** in High-Volume Logistics Middleware During Peak EDI Translation Bursts"
 ]
